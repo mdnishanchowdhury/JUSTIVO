@@ -7,6 +7,8 @@ import { router } from './router/router';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={router} />,
+    <div className='forum-font'>
+      <RouterProvider router={router} />,
+    </div>
   </StrictMode>,
 )
