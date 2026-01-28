@@ -2,7 +2,7 @@ function App() {
 
   return (
     <div>
-      <h1>app</h1>
+      <h1>this is app page</h1>
     </div>
   )
 }
